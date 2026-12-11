@@ -1,5 +1,5 @@
 // fx-signal エントリポイント: USD/JPY を監視し、シグナルを検知したらコンソールに出力する。
-// 使い方: npm start                       → 60秒ごとに監視、レートを5秒ごとに表示 (Ctrl+C で終了)
+// 使い方: npm start                       → 60秒ごとに監視、レートを1分ごとに表示 (Ctrl+C で終了)
 //         npm start -- --interval 30      → 監視間隔(秒)を指定
 //         npm start -- --price-interval 10 → レート表示の間隔(秒)を指定 (0 で非表示)
 //         npm start -- --once             → 1回だけ判定して終了
@@ -54,7 +54,7 @@ function argValue(name: string): string | undefined {
 }
 
 const intervalSec = Number(argValue("--interval") ?? 60);
-const priceIntervalSec = Number(argValue("--price-interval") ?? 5);
+const priceIntervalSec = Number(argValue("--price-interval") ?? 60);
 const once = process.argv.includes("--once");
 
 function now(): string {
