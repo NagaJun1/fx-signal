@@ -1,0 +1,19 @@
+{
+  "name": "fx-signal",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "start": "node index.ts",
+    "backtest": "node scripts/backtest.ts",
+    "analyze": "node scripts/analyze.ts",
+    "build": "tsc",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
